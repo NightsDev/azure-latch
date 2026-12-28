@@ -93,7 +93,6 @@
     "LyxBestRapper": [],
     "testerMVP": [],
     "diavoloMvp": [],
-    "sothisishowitfeels": [],
     "starboymvp": [],
     "ulquiorra": [],
     "rienMVP": [],
@@ -137,10 +136,6 @@
       1970964202,
       1038030553,
       2979765314
-    ],
-    "remiellethingy": [
-      261832676,
-      88094039
     ],
     "leaguemvp": [
       2979765314,
@@ -221,15 +216,6 @@
       389160571,
       135921660
     ],
-    "rulerofmyheart": [
-      3580594488,
-      1038030553,
-      1147190599,
-      11220041025,
-      2979765314,
-      3009900777,
-      152131626
-    ],
     "jimmymvp2": [],
     "gokuxzamasu": [
       3580594488,
@@ -303,7 +289,6 @@
     ],
     "seanopry": [],
     "frierenMVP": [],
-    "tarkanmvp": [],
     "sayakaMVP": [],
     "LowkeyMVP": [
       2979765314,
@@ -348,26 +333,6 @@
       389160571,
       135921660,
       152131626
-    ],
-    "brilliant": [
-      2979765314,
-      1139386827,
-      11220041025,
-      168416663,
-      469246586,
-      929501840,
-      261832676,
-      1970964202,
-      568225745,
-      3868750727,
-      3580594488,
-      470711491,
-      5319102072,
-      1038030553,
-      5344601978,
-      7709272512,
-      389160571,
-      135921660
     ],
     "fischertung": [
       2979765314,
@@ -601,10 +566,6 @@
     "2011x": [],
     "cs2": [],
     "theKJ": [],
-    "acheron": [
-      432828236,
-      568225745
-    ],
     "Goku": [
       2762900290
     ]
@@ -772,7 +733,6 @@
     "kaiserawk": [
       2762900290
     ],
-    "yurier": [],
     "control": [],
     "mobian": [],
     "legalhbe": [],
@@ -780,7 +740,6 @@
     "metavision": [],
     "isagi": [],
     "fl": [],
-    "marbleball": [],
     "gubby": [],
     "ballcontrol": [],
     "teambalancing": [],
@@ -788,7 +747,6 @@
       61956895
     ],
     "respawn": [],
-    "marble": [],
     "cs2": [],
     "tungify": [],
     "adware": [],
@@ -817,9 +775,6 @@
       11291526906,
       545724205
     ],
-    "coupletwirl": [
-      545724205
-    ],
     "shoutitout": [
       1038030553,
       1168015850,
@@ -838,7 +793,6 @@
       7709272512,
       7118189878
     ],
-    "sparxie": [],
     "IrisOutNew": [],
     "PunkRock": [],
     "Ippo": [],
@@ -847,14 +801,12 @@
     ],
     "elpadia": [],
     "eyesclosed": [],
-    "mirror": [],
     "SuperWalk": [],
     "iHateYouNiaplix": [],
     "redreaming": [
       896401419
     ],
     "sorry": [],
-    "LeagueTrophy": [],
     "brightestheart": [],
     "Groove": [],
     "kenkeshisingles": [
@@ -936,7 +888,6 @@
     ],
     "konosuba": [],
     "fridaynight": [],
-    "kitkit": [],
     "cryforme": [
       2586607364
     ],
@@ -944,7 +895,6 @@
     "dancindomino": [],
     "dancealone": [],
     "splits2": [],
-    "RobinSP": [],
     "larpwalking": [],
     "seanopry": [],
     "ihkktuff": [
@@ -1013,14 +963,6 @@
       1139386827
     ],
     "thechair": [],
-    "chimichanga": [],
-    "Bang": [
-      5213121738,
-      260222750,
-      113454594,
-      261832676
-    ],
-    "scuba": [],
     "delta": [
       389160571,
       1038030553,
@@ -1097,7 +1039,6 @@
     ]
   },
   "goaleffects": {
-    "yurier": [],
     "SoulEater": [],
     "yooHiori": [],
     "vagosandamartfoods": [
@@ -1109,7 +1050,6 @@
   },
   "commentators": {
     "Evernight": [],
-    "Roland": [],
-    "yurier": []
+    "Roland": []
   }
 }
