@@ -779,7 +779,9 @@
     "gubby": [],
     "ballcontrol": [],
     "teambalancing": [],
-    "scale": [],
+    "scale": [
+      61956895
+    ],
     "respawn": [],
     "marble": [],
     "cs2": [],
