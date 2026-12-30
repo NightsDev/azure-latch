@@ -3,23 +3,13 @@
     "LucyMvp": [
       1684644288
     ],
-    "nettspendlisteningparty": [
-      1684644288
-    ],
     "vydiaMVP": [
       1684644288
     ],
     "remmyava": [
       1684644288
     ],
-    "toastsdimensionalgubbyslashh": [
-      1684644288
-    ],
-    "gubbysword": [
-      1684644288,
-      9823387274
-    ],
-    "ironmousetuffmvp": [
+    "ironMouseTuffMVP": [
       1684644288,
       373457570,
       2979765314,
@@ -62,10 +52,6 @@
       7709272512,
       389160571,
       135921660
-    ],
-    "sorrychichi": [
-      1684644288,
-      9823387274
     ],
     "travisMVP": [
       1684644288
@@ -355,7 +341,7 @@
       389160571,
       135921660
     ],
-    "rezeMVP": [
+    "RezeMVP": [
       2912663972,
       134259709
     ],
@@ -418,10 +404,7 @@
       2619342846,
       2375049502
     ],
-    "painttheworlded": [
-      88094039
-    ],
-    "magnus": [
+    "magnusMVP": [
       3009900777,
       1931203237,
       1806140600,
@@ -448,14 +431,11 @@
       10960554598,
       1507727660
     ],
-    "rulerofmyheart": [
-      3580594488
-    ]
+    "icetea4cups": [],
+    "sugaronmytung": [],
+    "maliceMVP": []
   },
   "styles": {
-    "dukeerisia": [
-      3214371368
-    ],
     "cinder": [
       1684644288,
       2762900290,
@@ -486,15 +466,6 @@
       366074287
     ],
     "roland": [
-      1684644288
-    ],
-    "gremmy": [
-      1684644288
-    ],
-    "wally": [
-      1684644288
-    ],
-    "milkytillys": [
       1684644288
     ],
     "dawnwalker": [
@@ -569,26 +540,12 @@
     "akuma": [
       1911944568
     ],
-    "akashi": [
-      4912340790,
-      7814755297,
-      2762900290
-    ],
-    "izayoi": [
-      373457570
-    ],
-    "zantetsu": [],
-    "phainon": [],
     "exe": [],
-    "owner": [],
     "cid": [
       2762900290,
       373457570
     ],
-    "dustsbscreation": [],
-    "theexe": [],
     "2011x": [],
-    "cs2": [],
     "theKJ": [],
     "Goku": [
       2762900290
@@ -603,7 +560,8 @@
     "rin": [],
     "barou": [],
     "karasu": [],
-    "global": []
+    "global": [],
+    "masterykaiser": []
   },
   "commands": {
     "f": [
@@ -784,7 +742,6 @@
       61956895
     ],
     "respawn": [],
-    "cs2": [],
     "tungify": [],
     "adware": [],
     "invisible": [],
@@ -798,16 +755,16 @@
     "saeawk": [
       373457570
     ],
-    "homelande": [
-      373457570
-    ],
-    "rebel": [
-      2762900290,
-      5213121738
-    ],
-    "fit": [
-      1139386827
-    ]
+    "concept": [],
+    "evil": [],
+    "broadcast": [],
+    "whisper": [],
+    "remmybirthday": [],
+    "kick": [],
+    "ccd": [],
+    "nospecs": [],
+    "cf": [],
+    "unfreeze": []
   },
   "titles": {},
   "emotes": {
@@ -836,9 +793,6 @@
     "IrisOutNew": [],
     "PunkRock": [],
     "Ippo": [],
-    "GiveMeEverything": [
-      261832676
-    ],
     "elpadia": [],
     "eyesclosed": [],
     "SuperWalk": [],
@@ -905,7 +859,6 @@
       1520887436,
       850512411
     ],
-    "ohmyboy": [],
     "allieverwanted": [],
     "disobedience": [],
     "lamine": [],
@@ -932,7 +885,6 @@
       1139386827,
       1025983831
     ],
-    "konosuba": [],
     "fridaynight": [],
     "cryforme": [
       2586607364
@@ -943,7 +895,7 @@
     "splits2": [],
     "larpwalking": [],
     "seanopry": [],
-    "ihkktuff": [
+    "northstar": [
       1038030553,
       8588215558,
       2586607364,
@@ -1095,10 +1047,6 @@
       51313761,
       32852149
     ],
-    "Bang": [
-      1,
-      1027715791
-    ],
     "saucy": [
       3730120158,
       7874287740,
@@ -1142,14 +1090,16 @@
     "jealous": [
       1168015850,
       1541177459
-    ]
+    ],
+    "toctoc": [],
+    "domino": [],
+    "rampagev2": [],
+    "leesin": [],
+    "brainrotteto": []
   },
   "goaleffects": {
     "SoulEater": [],
     "yooHiori": [],
-    "vagosandamartfoods": [
-      850512411
-    ],
     "AmartVagosFoods": [
       850512411
     ]
